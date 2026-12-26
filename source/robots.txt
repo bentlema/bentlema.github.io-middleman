@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bentlema.github.io/sitemap.xml
+Sitemap: https://bentlema.github.io/motion-labs/sitemap.xml
