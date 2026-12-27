@@ -8,6 +8,18 @@ title: Hello, World.
   </div>
 
   <h1>Hello, World.</h1>
+
+  <ul class="sites">
+    <% data.sites.each do |site| %>
+      <li>
+        <a href="<%= site.url %>">
+          <span class="site-name"><%= site.name %></span>
+          <span class="site-description"><%= site.description %></span>
+        </a>
+      </li>
+    <% end %>
+  </ul><!-- .sites -->
+
   <a href="https://github.com/bentlema"> My Stuff on GitHub </a>
   <p class="doc">
      --bentlema 
